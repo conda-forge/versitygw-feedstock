@@ -1,5 +1,5 @@
 context:
-  version: "1.11.0"
+  version: "1.12.0"
 
 package:
   name: versitygw
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/versity/versitygw/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 97d35b99ce46c23c56723dbc46526de17b3b23e33b00e8044e9e3f420a3927c4
+  sha256: e6d0d149767e2b11862ebaec16f785f480ba2e423a60f16f2134fd941d7d6cf4
   target_directory: src
 
 build:
